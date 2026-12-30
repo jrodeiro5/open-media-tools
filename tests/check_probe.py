@@ -112,5 +112,6 @@ with tempfile.TemporaryDirectory() as d:
 
     server_names = set(re.findall(r'@mcp\.tool\(name="([^"]+)"', Path("src/media_tools/server.py").read_text()))
     ranked = {name for entries in TOOLS_BY_KIND.values() for name, _ in entries}
-    assert server_names - {"media_probe"} <= ranked, server_names - {"media_probe"} - ranked
+    unranked = {"media_probe", "call_with_files"}  # the probe itself and a transport wrapper, not file tools
+    assert server_names - unranked <= ranked, server_names - unranked - ranked
 print("ok")

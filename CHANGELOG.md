@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- `media_probe` now suggests `pdf_crop`, `pdf_ocr`, `image_redact`, `image_fill_background`, `image_product_photo` and `image_strip_metadata`; `pdf_ocr` ranks second for scanned PDFs.
+
 ## 0.3.0 — 2026-12-24
 
 First release on PyPI, as `open-media-tools`: Open Media Tools, with an `open-media-tools` command beside `media-tools`.
