@@ -6,9 +6,9 @@ build-backend = "hatchling.build"
 packages = ["src/media_tools"]
 
 [project]
-name = "media-tools-mcp"
+name = "open-media-tools"
 version = "0.3.0"
-description = "MCP server with 100+ local multimedia tools (PDF, video, image, audio, office docs, PII redaction)"
+description = "Local PDF, image, audio, video and Office tools (100+), as a CLI and an MCP server"
 readme = "README.md"
 license = "MIT"
 authors = [{ name = "Javier Rodeiro" }]
@@ -38,6 +38,7 @@ dependencies = [
     "liteparse>=2.11.1",
     "opencv-contrib-python-headless>=5.0.0.93",
     "openai>=3.13.0",
+    "audioop-lts>=0.3.1 ; python_full_version >= '3.13'",
 ]
 
 [dependency-groups]
@@ -54,6 +55,7 @@ dev = [
 
 [project.scripts]
 media-tools = "media_tools.cli:main"
+open-media-tools = "media_tools.cli:main"
 media-tools-server = "media_tools.server:main"
 media-tools-server-pdf = "media_tools.server:main_pdf"
 media-tools-server-image = "media_tools.server:main_image"
@@ -64,8 +66,8 @@ media-tools-server-ai = "media_tools.server:main_ai"
 media-tools-server-tts = "media_tools.server:main_tts"
 
 [project.urls]
-Homepage = "https://github.com/jrodeiro5/media-tools"
-Issues = "https://github.com/jrodeiro5/media-tools/issues"
+Homepage = "https://github.com/jrodeiro5/open-media-tools"
+Issues = "https://github.com/jrodeiro5/open-media-tools/issues"
 
 [project.optional-dependencies]
 docx = [

@@ -3,7 +3,7 @@ name: media-tools
 description: "Use when the user wants to process PDF, image, audio, video or Office files with the media-tools MCP server. Examples: 'merge these PDFs', 'transcribe this clip', 'what can you do with this file', 'remove the background', 'scan for Spanish ID numbers'"
 ---
 
-# media-tools — local-first multimedia MCP server
+# Open Media Tools — local-first multimedia MCP server
 
 104 tools. Files never leave the machine (except `url_to_markdown`, which uses Firecrawl cloud).
 
@@ -11,7 +11,7 @@ description: "Use when the user wants to process PDF, image, audio, video or Off
 
 Full server: `http://localhost:8020/mcp` (`uv run media-tools-server`).
 Low-context mode: `MEDIA_TOOLS_SEARCH=1` exposes only `search_tools` + `call_tool` (~330 tokens instead of ~13.7k) — prefer it when the task needs few tools.
-Docker: `docker run -p 8020:8020 ghcr.io/jrodeiro5/media-tools` (full binaries inside: ffmpeg with libass, tesseract, ghostscript, LibreOffice).
+Docker: `docker run -p 8020:8020 ghcr.io/jrodeiro5/open-media-tools` (full binaries inside: ffmpeg with libass, tesseract, ghostscript, LibreOffice).
 
 ## Start every task with media_probe
 

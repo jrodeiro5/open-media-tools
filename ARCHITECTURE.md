@@ -1,6 +1,6 @@
 # Architecture
 
-One set of toolkits, three front doors: the MCP server, the scoped servers and the CLI. Tools never call each other over MCP; they call the toolkit classes directly.
+Open Media Tools has one set of toolkits and three front doors: the MCP server, the scoped servers and the CLI. Tools never call each other over MCP; they call the toolkit classes directly.
 
 ```mermaid
 flowchart LR

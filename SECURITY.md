@@ -4,7 +4,7 @@
 
 Please do not open a public issue for security vulnerabilities.
 
-Instead, report it privately via [GitHub Security Advisories](https://github.com/jrodeiro5/media-tools/security/advisories/new).
+Instead, report it privately via [GitHub Security Advisories](https://github.com/jrodeiro5/open-media-tools/security/advisories/new).
 
 Include:
 - A description of the vulnerability and its impact

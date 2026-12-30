@@ -17,6 +17,6 @@ labels: bug
 
 ## Environment
 
-- media-tools version:
+- Open Media Tools version:
 - Python version:
 - OS:

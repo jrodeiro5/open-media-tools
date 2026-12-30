@@ -20,7 +20,7 @@ clients (OpenWebUI, Claude Desktop, agent frameworks).
 
 ## Server construction
 
-`server.py` creates a single `FastMCP("Media Tools")` instance and registers
+`server.py` creates a single `FastMCP("Open Media Tools")` instance and registers
 all tools as `@mcp.tool` decorators [@server-py]. The underlying logic lives in
 the [Toolkit classes](toolkit-pattern), which the server
 imports at module level. The server is configured with a

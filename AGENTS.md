@@ -1,4 +1,4 @@
-# media-tools
+# Open Media Tools
 
 MCP server (FastMCP, streamable-http, no stdio) plus a homegrown argparse CLI over the same toolkits: PDF, image, audio, video, Office, PII, AI, TTS, batch sweep. 90 tools; `src/media_tools/tools/*.py` hold the toolkits, `server.py` registers them (tagged by family), `cli.py` mirrors most of them.
 

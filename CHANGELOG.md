@@ -4,13 +4,14 @@
 
 ## 0.3.0 — 2026-12-24
 
-First release on PyPI, as `media-tools-mcp`.
+First release on PyPI, as `open-media-tools`: Open Media Tools, with an `open-media-tools` command beside `media-tools`.
 
 - New tools (104→110): `pdf_ocr`, `pdf_crop`, `image_strip_metadata`, `image_redact`, `image_fill_background`, `image_product_photo`.
 - `MEDIA_TOOLS_ROOT` confines file paths and disables URL inputs; `MEDIA_TOOLS_FILES_IN_CALL=1` adds `call_with_files` for clients that share no disk with the server; `/healthz` route.
 - `pdf_redact` matches phrases across words, adds `mode=pixelate`, and fails when a pattern is not found.
 - Configurable OpenAI-compatible vision endpoint for OCR; the LiteLLM key is never sent to an overridden endpoint.
 - Background removal names its model (u2net, Apache-2.0), and heavy inference runs one at a time.
+- Installs on Python 3.13+ (`audioop-lts`, which `pydub` needs).
 - `pdf_compress`, `pdf_watermark`, page numbers and `image_text` fixes.
 - Source distribution carries only the package, README, license and changelog.
 

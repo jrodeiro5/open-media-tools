@@ -46,7 +46,7 @@ class Limits(Middleware):
 
 
 mcp = FastMCP(
-    "Media Tools",
+    "Open Media Tools",
     instructions=(
         "Multimedia processing MCP server: "
         "PDF merge/split/compress/convert, video conversion, "

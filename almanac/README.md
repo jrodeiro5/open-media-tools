@@ -12,7 +12,7 @@ project context that future agents should not rediscover from scratch.
 
 ## What the repo is
 
-`media-tools` is an MCP server exposing 104 tools
+Open Media Tools (module `media_tools`) is an MCP server exposing 104 tools
 covering PDF, image, audio, video, Office documents, and AI-powered document
 analysis. It runs locally via [FastMCP](https://github.com/paulpavad/fastmcp)
 and can be dropped into any MCP-compatible client.

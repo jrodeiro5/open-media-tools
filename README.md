@@ -1,13 +1,13 @@
-<p align="center"><img src="https://raw.githubusercontent.com/jrodeiro5/media-tools/main/assets/logo.svg" alt="media_tools" width="480"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/jrodeiro5/open-media-tools/main/assets/logo.svg" alt="open-media-tools" width="600"></p>
 
 <p align="center">
-  An MCP server that lets your AI client work with PDFs, images, audio, video and Office files.<br>
-  110 tools, one command to start.
+  A local, open-source alternative to iLovePDF and iLoveIMG: PDF, image, audio, video and Office files.<br>
+  110 tools, as a command line and an MCP server for your AI client.
 </p>
 
 <p align="center">
-  <a href="https://github.com/jrodeiro5/media-tools/actions/workflows/ci.yml"><img src="https://github.com/jrodeiro5/media-tools/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="https://github.com/jrodeiro5/media-tools/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-ffb02e" alt="MIT license"></a>
+  <a href="https://github.com/jrodeiro5/open-media-tools/actions/workflows/ci.yml"><img src="https://github.com/jrodeiro5/open-media-tools/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/jrodeiro5/open-media-tools/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-ffb02e" alt="MIT license"></a>
   <img src="https://img.shields.io/badge/python-3.11%2B-12141a" alt="Python 3.11+">
   <img src="https://img.shields.io/badge/MCP-streamable--http-12141a" alt="MCP streamable-http">
 </p>
@@ -19,7 +19,7 @@
   <a href="#development">Development</a>
 </p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/jrodeiro5/media-tools/main/assets/demo.svg" alt="Terminal demo: merge and compress PDFs, then start the MCP server" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/jrodeiro5/open-media-tools/main/assets/demo.svg" alt="Terminal demo: merge and compress PDFs, then start the MCP server" width="720"></p>
 
 ---
 
@@ -30,13 +30,14 @@ Built on [FastMCP](https://github.com/PrefectHQ/fastmcp). Works with any MCP cli
 ## Quick start
 
 ```bash
-uvx --from media-tools-mcp media-tools-server        # http://localhost:8020/mcp
+uvx open-media-tools pdf merge a.pdf b.pdf --output merged.pdf   # command line
+uvx --from open-media-tools media-tools-server                   # MCP server, http://localhost:8020/mcp
 ```
 
 Or from source:
 
 ```bash
-git clone https://github.com/jrodeiro5/media-tools && cd media-tools
+git clone https://github.com/jrodeiro5/open-media-tools && cd open-media-tools
 uv sync
 uv run media-tools-server
 ```
@@ -70,9 +71,9 @@ For a client that shares no disk with the server (an agent in a cluster, behind 
 <tr><td><b>Probe</b> · 1</td><td>sniff any file (magic bytes + metadata) and rank the tools that apply</td></tr>
 </table>
 
-`pdf_to_docx` uses LibreOffice by default (text ends up in text boxes). For real layout reconstruction install the `docx` extra (`uvx --from "media-tools-mcp[docx]" media-tools-server`, or `uv sync --extra docx` from source), which adds pdf2docx and its AGPL-3.0 PyMuPDF dependency.
+`pdf_to_docx` uses LibreOffice by default (text ends up in text boxes). For real layout reconstruction install the `docx` extra (`uvx --from "open-media-tools[docx]" media-tools-server`, or `uv sync --extra docx` from source), which adds pdf2docx and its AGPL-3.0 PyMuPDF dependency.
 
-`pii_scan` and `pii_redact` need the optional extra (`media-tools-mcp[pii]`, or `uv sync --extra pii` from source; adds Presidio). They match by pattern and checksum, so names and addresses are not detected, and `pii_scan` returns masked previews, never the raw values.
+`pii_scan` and `pii_redact` need the optional extra (`open-media-tools[pii]`, or `uv sync --extra pii` from source; adds Presidio). They match by pattern and checksum, so names and addresses are not detected, and `pii_scan` returns masked previews, never the raw values.
 
 `pdf_redact` renders the matched pages to images and paints over the matches, so the text is gone from the file, not just hidden. Those pages lose their selectable text.
 
@@ -130,8 +131,8 @@ uvx pre-commit run --all-files   # ruff, mypy, bandit, semgrep, gitleaks
 
 CI runs the same hooks on Python 3.11 and 3.13, plus CodeQL, gitleaks and zizmor. Found a vulnerability? Use the repository's private vulnerability reporting rather than a public issue.
 
-Roadmap: see [ROADMAP.md](https://github.com/jrodeiro5/media-tools/blob/main/ROADMAP.md) (user-facing).
+Roadmap: see [ROADMAP.md](https://github.com/jrodeiro5/open-media-tools/blob/main/ROADMAP.md) (user-facing).
 
 ## License
 
-[MIT](https://github.com/jrodeiro5/media-tools/blob/main/LICENSE). The logo wordmark is outlined from [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono) (SIL OFL 1.1).
+[MIT](https://github.com/jrodeiro5/open-media-tools/blob/main/LICENSE). The logo wordmark is outlined from [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono) (SIL OFL 1.1).
