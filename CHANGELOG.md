@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.3.1 — 2026-12-30
 
 - `media_probe` now suggests `pdf_crop`, `pdf_ocr`, `image_redact`, `image_fill_background`, `image_product_photo` and `image_strip_metadata`; `pdf_ocr` ranks second for scanned PDFs.
 

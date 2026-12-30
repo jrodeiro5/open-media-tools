@@ -7,7 +7,7 @@ packages = ["src/media_tools"]
 
 [project]
 name = "open-media-tools"
-version = "0.3.0"
+version = "0.3.1"
 description = "Local PDF, image, audio, video and Office tools (100+), as a CLI and an MCP server"
 readme = "README.md"
 license = "MIT"
