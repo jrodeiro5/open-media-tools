@@ -21,7 +21,7 @@ class AIToolkit:
     @staticmethod
     def _get_model() -> str:
         """Get model name from environment."""
-        return os.environ.get("LLM_MODEL", "local-gemma4-e4b-vision")
+        return os.environ.get("LLM_MODEL", "local-inkling-2-mini")
 
     @staticmethod
     def _read_document(input_path: str) -> str:
